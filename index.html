@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Beautiful Flower Page</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- Lottie for animations -->
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+<style>
+/* Animated Petals Background */
+.petal {
+position: fixed;
+top: -50px;
+width: 40px;
+height: 40px;
+background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Pink_flower_icon.png/600px-Pink_flower_icon.png');
+background-size: cover;
+opacity: 0.8;
+pointer-events: none;
+animation: fall linear infinite;
+}
+
+
+@keyframes fall {
+0% { transform: translateY(-50px) rotate(0deg); }
+100% { transform: translateY(110vh) rotate(360deg); }
+}
+</style>
+</head>
+<body class="bg-gray-100 text-gray-800 overflow-x-hidden">
+
+
+<!-- Generate petals -->
+<script>
+for (let i = 0; i < 20; i++) {
+const petal = document.createElement('div');
+petal.className = 'petal';
+petal.style.left = Math.random() * window.innerWidth + 'px';
+petal.style.animationDuration = (5 + Math.random() * 10) + 's';
+petal.style.animationDelay = Math.random() * 10 + 's';
+document.body.appendChild(petal);
+}
+</script>
+
+
+<!-- Hero Section -->
+<section class="w-full bg-gradient-to-r from-purple-600 via-pink-500 to-red-500 text-white py-20 shadow-xl mb-10 relative z-10">
+<div class="max-w-4xl mx-auto text-center px-6">
+<h1 class="text-6xl font-extrabold drop-shadow-xl">Welcome to the Flower World created by Arha-the programmer</h1>
+<p class="mt-4 text-xl opacity-90">Explore the beauty, colors, and magic of flowers from around the globe.</p>
+<a href="https://www.google.com/search?q=beautiful+flowers" class="inline-block mt-8 bg-white text-purple-700 font-bold py-3 px-8 rounded-full shadow hover:bg-purple-100 transition">Discover More</a>
+</div>
+<!-- Flower animation -->
+<lottie-player src="https://assets2.lottiefiles.com/packages/lf20_q5pk6p1k.json" background="transparent" speed="1" style="width: 150px; height: 150px; position: absolute; top: 20px; right: 50px;" loop autoplay></lottie-player>
+<lottie-player src="https://assets2.lottiefiles.com/packages/lf20_q5pk6p1k.json" background="transparent" speed="1" style="width: 100px; height: 100px; position: absolute; bottom: 30px; left: 20px;" loop autoplay></lottie-player>
+</section>
+
+
+<div id="content" class="max-w-3xl mx-auto bg-white shadow-lg rounded-2xl p-8 relative z-10">
+<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="Flowers" class="w-full h-64 object-cover rounded-xl shadow-md mb-6" />
+<h1 class="text-5xl font-extrabold text-purple-700 mb-6 text-center drop-shadow-lg">Amazing Flowers Collection by Arha
+</h1>
+<p class="leading-7 text-lg text-gray-800">
+Lorem ipsum, dolor sit amet consectetur adipisicing elit. Reiciendis dolorem architecto maiores veniam officiis vel accusamus nulla facere, ipsa provident ipsum similique quas quis perspiciatis fugit necessitatibus iure libero dolore.
+Voluptatem itaque odit laboriosam saepe. Et tenetur pariatur aperiam reprehenderit! Placeat libero eius non fuga. Explicabo nostrum inventore expedita perspiciatis enim incidunt. Impedit laboriosam totam aperiam corrupti blanditiis, laborum perferendis?
+</p>
+
+
+<!-- Videos Section -->
+<div class="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-6">
+<iframe class="w-full h-64 rounded-xl shadow-lg" src="https://www.youtube.com/embed/ScMzIvxBSi4" title="Flower Video 1" frameborder="0" allowfullscreen></iframe>
+<iframe class="w-full h-64 rounded-xl shadow-lg" src="https://www.youtube.com/embed/xDMP3i36naA" title="Flower Video 2" frameborder="0" allowfullscreen></iframe>
+</div>
+
+
+<!-- Sidebar with Button Links in Grid -->
+<aside class="mt-10 bg-white/70 backdrop-blur rounded-xl shadow-xl p-6 border border-purple-200">
+<h2 class="text-2xl font-bold text-purple-800 mb-4 text-center">Useful Links</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<a href="https://www.google.com/search?q=flowers" class="block text-center py-3 px-4 bg-purple-600 text-white font-semibold rounded-xl shadow hover:bg-purple-700 transition">Google Flowers</a>
+<a href="https://unsplash.com/s/photos/flowers" class="block text-center py-3 px-4 bg-blue-600 text-white font-semibold rounded-xl shadow hover:bg-blue-700 transition">Flower Images</a>
+<a href="https://en.wikipedia.org/wiki/Flower" class="block text-center py-3 px-4 bg-pink-600 text-white font-semibold rounded-xl shadow hover:bg-pink-700 transition">Wikipedia Flowers</a>
+<a href="https://www.youtube.com/results?search_query=flowers" class="block text-center py-3 px-4 bg-green-600 text-white font-semibold rounded-xl shadow hover:bg-green-700 transition">Flower Videos</a>
+</div>
+</aside>
+</div>
+
+
+<!-- Footer -->
+<footer class="mt-16 bg-gray-900 text-gray-300 py-10 relative z-10">
+<div class="max-w-4xl mx-auto px-6 text-center">
+<h3 class="text-2xl font-bold text-white mb-3">Flower World</h3>
+<p class="text-sm mb-6">Celebrating the beauty, colors, and fragrance of nature — one flower at a time.</p>
+
+
+<div class="flex justify-center space-x-6 mb-6">
+<a href="#" class="hover:text-white transition">Home</a>
+<a href="#content" class="hover:text-white transition">Flower Articles</a>
+<a href="https://unsplash.com/s/photos/flowers" class="hover:text-white transition">Gallery</a>
+<a href="https://www.google.com/search?q=flower+types" class="hover:text-white transition">Learn More</a>
+</div>
+
+
+<p class="text-xs opacity-70">© 2025 Flower World. Created by <span class="font-semibold text-white">Arha</span>. All rights reserved.</p>
+</div>
+</footer>
+
+
+</body>
+</html>
